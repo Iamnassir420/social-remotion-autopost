@@ -1,0 +1,27 @@
+node_modules/
+out/
+logs/
+
+# secrets — never commit
+.env
+.env.local
+.ig_token.json
+.ig_short_token.txt
+.li_token.json
+.li_token.txt
+
+# generated media
+public/social_poster_*
+public/pixabay_*
+public/vo_*
+public/*.mp4
+!public/placeholder.jpg
+public/whoosh.mp3
+public/powerful_dramatic_trailer.mp3
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

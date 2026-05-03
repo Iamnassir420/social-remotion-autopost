@@ -1,0 +1,29 @@
+{
+  "name": "social-remotion-autopost",
+  "version": "1.0.0",
+  "description": "Agentic content pipeline: AI-generated poster -> Remotion motion video with VO + music -> auto-post to LinkedIn, X, and Instagram.",
+  "main": "src/index.ts",
+  "scripts": {
+    "preview": "remotion studio src/index.ts",
+    "render": "node scripts/render.js",
+    "vo": "node scripts/gen_vo.js --from-props --update-props",
+    "post:ig": "node scripts/post_instagram.js --video out/social.mp4 --caption @out/ig_caption.txt",
+    "post:li": "node scripts/post_linkedin.js --video out/social.mp4 --caption @out/ig_caption.txt"
+  },
+  "type": "commonjs",
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.451",
+    "@remotion/cli": "^4.0.451",
+    "@remotion/renderer": "^4.0.451",
+    "msedge-tts": "^2.0.5",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "^4.0.451"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "typescript": "^6.0.3"
+  }
+}
